@@ -1,0 +1,956 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Black Galaxy Productions | Los Angeles Videographer</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Black Galaxy Productions — Los Angeles videography for nightlife venues, fashion and model brands, and agencies. Event recaps, monthly social content, and remote video editing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Hanken+Grotesk:wght@300;400;500;600;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a film-strip page — wide cinematic hero, then sections framed like
+   frames on a timeline, each with a timecode slate in the left margin. */
+:root{
+  --void:#07060a;        /* matte black, faint violet bias */
+  --panel:#0f0d15;       /* raised surface */
+  --line:#262230;        /* hairlines */
+  --mist:#b3adc2;        /* secondary text, violet-grey (lifted for small-text contrast) */
+  --violet-text:#a98bff; /* accent for small text on black, where the base violet is too dim */
+  --paper-ink:#24202e;   /* body text on the light services band */
+  --paper-mute:#3d3849;  /* secondary text on the light band */
+  --paper-line:#cdc8d6;  /* hairlines on the light band */
+  --ink:#f4f2f7;         /* primary text, warm white */
+  --violet:#7b4dff;      /* deep cosmic purple, the one accent */
+  --violet-deep:#2a1458; /* purple shadows */
+  --display:"Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
+  --body:"Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --mono:"JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --gutter:max(16px, env(safe-area-inset-left, 0px));
+  --gutter-r:max(16px, env(safe-area-inset-right, 0px));
+  --maxw:1280px;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--void);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+::selection{background:var(--violet);color:var(--ink)}
+:focus-visible{outline:2px solid var(--violet);outline-offset:3px;border-radius:2px}
+
+.wrap{max-width:var(--maxw);margin:0 auto;padding-left:calc(var(--gutter) + 8px);padding-right:calc(var(--gutter-r) + 8px)}
+.mono{font-family:var(--mono);font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--mist)}
+section[id],header[id]{scroll-margin-top:80px}
+.eyebrow{display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--violet)}
+h1,h2,h3{text-wrap:balance;margin:0;font-weight:400}
+p{margin:0}
+
+/* ---------- NAV ---------- */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);transition:background .4s, border-color .4s;border-bottom:1px solid transparent}
+.nav.scrolled{background:rgba(7,6,10,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand-mark{width:28px;height:28px;flex:none}
+.brand-name{font-family:var(--body);font-weight:800;font-size:13px;letter-spacing:.28em;text-transform:uppercase}
+.nav-links{display:flex;gap:32px;align-items:center}
+.nav-links a{text-decoration:none;font-size:14px;color:var(--mist);transition:color .2s}
+.nav-links a:hover{color:var(--ink)}
+.nav-links a.btn{color:var(--void);white-space:nowrap}
+.nav-links a.btn:hover{color:var(--ink)}
+.brand-name{white-space:nowrap}
+@media (max-width:400px){.brand-name{letter-spacing:.18em;font-size:12px}}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--body);font-weight:600;font-size:14px;letter-spacing:.04em;padding:14px 22px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--void);text-decoration:none;cursor:pointer;transition:transform .25s, background .25s, color .25s, border-color .25s}
+.btn:hover{background:var(--violet);border-color:var(--violet);color:var(--ink);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--violet);background:transparent}
+.btn.sm{padding:10px 18px;font-size:13px}
+.menu-btn{display:none;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:16px;height:1.5px;background:currentColor;position:relative;transition:transform .3s, background .3s}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0}
+.menu-btn span::before{top:-5px}.menu-btn span::after{top:5px}
+.menu-btn[aria-expanded="true"] span{background:transparent}
+.menu-btn[aria-expanded="true"] span::before{transform:translateY(5px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span::after{transform:translateY(-5px) rotate(-45deg)}
+.mobile-menu{border-top:1px solid var(--line);background:rgba(7,6,10,.96);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.mobile-menu .wrap{display:flex;flex-direction:column;padding-block:8px 24px}
+.mobile-menu a{font-family:var(--display);font-size:30px;text-decoration:none;padding-block:12px;border-bottom:1px solid var(--line)}
+.mobile-menu a:nth-last-child(2){border-bottom:0}
+@media (max-width:820px){.nav-links a:not(.btn){display:none}.nav-links{gap:10px}.menu-btn{display:inline-flex}}
+@media (min-width:821px){.mobile-menu{display:none!important}}
+@media (max-width:420px){.nav-links .btn.sm{display:none}}
+.mobile-menu .btn{margin-top:16px;align-self:flex-start;font-family:var(--body);font-size:15px;padding:14px 22px;border-bottom:1px solid var(--ink)}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;overflow:hidden;padding-top:clamp(140px,20vh,200px);padding-bottom:clamp(64px,10vh,110px);isolation:isolate}
+#stars{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% -10%;height:80%;z-index:-1;
+  background:radial-gradient(60% 60% at 70% 30%, rgba(123,77,255,.28), transparent 70%),
+             radial-gradient(40% 50% at 15% 80%, rgba(42,20,88,.55), transparent 70%)}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:48px}
+.hero h1{font-family:var(--display);font-size:clamp(52px,10.5vw,168px);line-height:.9;letter-spacing:-.025em;font-weight:400}
+.hero h1 .row{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .row > span{display:inline-block;animation:rise 1.2s cubic-bezier(.2,.7,.1,1) both}
+.hero h1 .row:nth-child(2) > span{animation-delay:.12s}
+.hero h1 .row:nth-child(3) > span{animation-delay:.24s}
+.hero h1 em{font-style:italic;font-weight:400;color:var(--violet)}
+.hero h1 .wide{font-family:var(--body);font-weight:800;font-size:.42em;letter-spacing:.32em;text-transform:uppercase;vertical-align:.55em;margin-left:.3em;color:var(--mist)}
+@keyframes rise{from{transform:translateY(40%);opacity:.0001}to{transform:none;opacity:1}}
+.hero-foot{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:end;animation:fade 1.2s .5s both}
+@keyframes fade{from{opacity:.0001;transform:translateY(12px)}to{opacity:1;transform:none}}
+.hero-lede{max-width:46ch;font-size:clamp(17px,1.6vw,20px);color:var(--mist)}
+.hero-lede strong{color:var(--ink);font-weight:500}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end}
+.slate{display:flex;gap:28px;flex-wrap:wrap;margin-top:56px;padding-top:20px;border-top:1px solid var(--line)}
+.slate div{display:flex;flex-direction:column;gap:4px}
+.slate b{font-family:var(--mono);font-weight:500;font-size:13px;color:var(--ink);letter-spacing:.06em}
+@media (max-width:820px){.hero-foot{grid-template-columns:1fr}.hero-actions{justify-content:flex-start}}
+@media (prefers-reduced-motion:reduce){.hero h1 .row>span,.hero-foot{animation:none}}
+
+/* ---------- SECTIONS ---------- */
+section{position:relative}
+.sec{padding-block:clamp(80px,12vw,150px)}
+.sec-head{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:32px;margin-bottom:56px;align-items:start}
+.sec-head h2{font-family:var(--display);font-size:clamp(38px,5.4vw,76px);line-height:1;letter-spacing:-.02em}
+.sec-head h2 em{font-style:italic;color:var(--violet)}
+.sec-head .sub{margin-top:20px;max-width:58ch;color:var(--mist)}
+.tc{padding-top:14px}
+@media (max-width:720px){.sec-head{grid-template-columns:1fr;gap:16px}.tc{padding-top:0}}
+
+.reveal{transition:opacity .9s ease, transform .9s cubic-bezier(.2,.7,.1,1)}
+.js .reveal.pre{opacity:.0001;transform:translateY(24px)}
+@media (prefers-reduced-motion:reduce){.js .reveal.pre{opacity:1;transform:none}}
+
+/* ---------- REEL ---------- */
+.reel-frame{position:relative;aspect-ratio:16/9;max-width:100%;border-radius:4px;overflow:hidden;background:var(--panel);border:1px solid var(--line);cursor:pointer}
+.reel-frame video,.reel-frame canvas,.reel-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.reel-ui{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(14px,2.4vw,28px);pointer-events:none;background:linear-gradient(180deg,rgba(7,6,10,.55),transparent 30%,transparent 65%,rgba(7,6,10,.75))}
+.reel-top,.reel-bot{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.rec{display:flex;align-items:center;gap:8px}
+.rec i{width:8px;height:8px;border-radius:50%;background:var(--violet);box-shadow:0 0 12px var(--violet);animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.25}}
+.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:clamp(72px,9vw,108px);aspect-ratio:1;border-radius:50%;border:1px solid rgba(244,242,247,.5);display:grid;place-items:center;background:rgba(7,6,10,.35);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:transform .4s, background .4s, border-color .4s;pointer-events:none}
+.play svg{width:28%;margin-left:6%}
+.reel-frame:hover .play,.card:hover .play{transform:translate(-50%,-50%) scale(1.08);background:var(--violet);border-color:var(--violet)}
+.brackets span{position:absolute;width:22px;height:22px;border-color:rgba(244,242,247,.55);border-style:solid}
+.brackets span:nth-child(1){top:12px;left:12px;border-width:1px 0 0 1px}
+.brackets span:nth-child(2){top:12px;right:12px;border-width:1px 1px 0 0}
+.brackets span:nth-child(3){bottom:12px;left:12px;border-width:0 0 1px 1px}
+.brackets span:nth-child(4){bottom:12px;right:12px;border-width:0 1px 1px 0}
+.ph-note{position:absolute;left:50%;top:calc(50% + clamp(56px,7vw,80px));transform:translateX(-50%);white-space:nowrap}
+@media (max-width:520px){.ph-note{display:none}}
+
+/* ---------- WORK ---------- */
+.work-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
+.card{position:relative;display:flex;flex-direction:column;gap:18px;cursor:pointer;text-align:left;background:none;border:0;padding:0;color:inherit;font:inherit;min-width:0}
+.card:nth-child(1){grid-column:span 7}
+.card:nth-child(2){grid-column:span 5;margin-top:clamp(0px,8vw,120px)}
+.card:nth-child(3){grid-column:3 / span 8}
+.card .thumb{position:relative;overflow:hidden;border-radius:4px;border:1px solid var(--line);background:var(--panel);max-width:100%}
+.card:nth-child(1) .thumb{aspect-ratio:16/10}
+.card:nth-child(2) .thumb{aspect-ratio:4/5}
+.card:nth-child(3) .thumb{aspect-ratio:21/9}
+.card .thumb canvas,.card .thumb img,.card .thumb video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.1,1)}
+.card:hover .thumb canvas,.card:hover .thumb img,.card:hover .thumb video{transform:scale(1.04)}
+.card .play{width:64px;opacity:0;transition:opacity .4s, transform .4s, background .4s}
+.card:hover .play,.card:focus-visible .play{opacity:1}
+@media (hover:none){.card .play{opacity:1}}
+.card-cta{font-family:var(--mono);font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--violet-text)}
+.card-meta{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.card h3{font-family:var(--display);font-size:clamp(26px,2.8vw,38px);line-height:1.05}
+.card h3 em{font-style:italic;color:var(--violet)}
+.card p{color:var(--mist);max-width:52ch;font-size:16px}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tag{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border:1px solid var(--line);border-radius:999px;color:var(--mist)}
+.roles{display:flex;flex-direction:column;gap:10px;padding-top:16px;border-top:1px solid var(--line);max-width:52ch}
+.roles-label{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--violet-text)}
+.roles ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 18px}
+.roles li{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--ink)}
+.roles li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--violet);box-shadow:0 0 10px var(--violet);flex:none}
+@media (max-width:420px){.roles ul{grid-template-columns:1fr}}
+.ph-badge{position:absolute;top:12px;left:12px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:5px 9px;border-radius:2px;background:rgba(7,6,10,.7);color:var(--mist);border:1px dashed var(--line)}
+@media (max-width:820px){.card:nth-child(n){grid-column:1/-1;margin-top:0}}
+
+/* ---------- SERVICES ---------- */
+.services{background:var(--ink);color:var(--void)}
+.services .mono{color:var(--paper-mute)}
+.services .sec-head .sub{color:var(--paper-ink);font-size:18px}
+.services .sec-head h2 em{color:#5a2fd6}
+.svc-list{border-top:1px solid var(--paper-line)}
+.svc{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1.1fr) minmax(0,1fr);gap:32px;padding-block:36px;border-bottom:1px solid var(--paper-line);align-items:start;transition:background .4s}
+.svc h3{font-family:var(--display);font-size:clamp(28px,3.4vw,46px);line-height:1}
+.svc p{color:var(--paper-ink);max-width:48ch;font-size:17px;line-height:1.65}
+.svc ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.svc li{font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;padding:6px 12px;border:1px solid #b9b3c5;border-radius:999px;color:var(--paper-ink)}
+.svc .spec{font-family:var(--mono);font-size:13px;font-weight:500;color:#5a2fd6;letter-spacing:.06em;padding-top:10px}
+.who{display:flex;flex-wrap:wrap;gap:10px 28px;margin-bottom:40px;padding:20px 0;border-block:1px solid var(--paper-line)}
+.who div{display:flex;flex-direction:column;gap:4px;min-width:0}
+.who b{font-family:var(--body);font-weight:600;font-size:17px;color:var(--paper-ink)}
+.who span{font-size:15px;color:var(--paper-mute)}
+@media (max-width:820px){.svc{grid-template-columns:1fr;gap:12px}.svc .spec{padding-top:0}}
+
+.process{margin-top:80px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:var(--paper-line);border:1px solid var(--paper-line)}
+.step{background:var(--ink);padding:24px 20px 28px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.step .n{font-family:var(--mono);font-size:13px;font-weight:500;color:#5a2fd6;letter-spacing:.1em}
+.step h4{margin:0;font-family:var(--body);font-weight:600;font-size:18px;color:var(--paper-ink)}
+.step p{font-size:15.5px;color:var(--paper-mute);line-height:1.55}
+@media (max-width:980px){.process{grid-template-columns:repeat(2,minmax(0,1fr))}.step:last-child{grid-column:1/-1}}
+@media (max-width:520px){.process{grid-template-columns:1fr}}
+
+.remote{margin-top:56px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+.remote p{color:var(--paper-ink);max-width:52ch;font-size:17px}
+.remote .btn{justify-self:end;background:var(--void);color:var(--ink);border-color:var(--void)}
+.remote .btn:hover{background:var(--violet);border-color:var(--violet)}
+@media (max-width:820px){.remote{grid-template-columns:1fr}.remote .btn{justify-self:start}}
+
+/* ---------- MARQUEE ---------- */
+.marquee{overflow:hidden;border-block:1px solid var(--line);padding-block:22px;white-space:nowrap}
+.marquee-track{display:inline-flex;gap:48px;animation:slide 40s linear infinite;padding-left:48px}
+.marquee span{font-family:var(--display);font-style:italic;font-size:clamp(28px,4vw,52px);color:var(--mist)}
+.marquee span.star{font-style:normal;color:var(--violet);font-size:.6em;align-self:center}
+@keyframes slide{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.marquee-track{animation:none}}
+
+/* ---------- CONTACT ---------- */
+.contact-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.contact h2{font-family:var(--display);font-size:clamp(48px,7.5vw,112px);line-height:.92;letter-spacing:-.025em}
+.contact h2 em{font-style:italic;color:var(--violet)}
+.direct{margin-top:40px;display:flex;flex-direction:column;gap:22px}
+.direct-row{display:flex;flex-direction:column;gap:6px}
+.direct-row .val{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:clamp(17px,1.8vw,22px);word-break:break-all}
+.copy{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;background:none;border:1px solid var(--line);color:var(--mist);padding:8px 12px;border-radius:999px;cursor:pointer}
+.copy:hover{border-color:var(--violet);color:var(--ink)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:20px;background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:clamp(20px,3vw,36px)}
+.field{display:flex;flex-direction:column;gap:8px;min-width:0}
+.field.full{grid-column:1/-1}
+label{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mist)}
+input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--line);padding:10px 0;border-radius:0;transition:border-color .25s;width:100%}
+select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--mist) 50%),linear-gradient(135deg,var(--mist) 50%,transparent 50%);background-position:calc(100% - 12px) 55%,calc(100% - 7px) 55%;background-size:5px 5px;background-repeat:no-repeat}
+select option{background:var(--panel);color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--violet)}
+textarea{resize:vertical;min-height:120px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips label{cursor:pointer;padding:10px 14px;border:1px solid var(--line);border-radius:999px;font-size:12px;transition:all .2s;color:var(--mist)}
+.chips input:checked + label{background:var(--violet);border-color:var(--violet);color:var(--ink)}
+.chips input:focus-visible + label{outline:2px solid var(--violet);outline-offset:2px}
+.form-foot{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:8px}
+.form-foot small{color:var(--mist);font-size:14px;max-width:38ch}
+.form-foot small.err{color:var(--violet-text)}
+.req{color:var(--violet-text)}
+.result{grid-column:1/-1;border:1px solid var(--violet);border-radius:4px;padding:16px;background:rgba(123,77,255,.08)}
+.result p{font-size:14px;color:var(--mist);margin-bottom:10px}
+.result pre{white-space:pre-wrap;font-family:var(--mono);font-size:12px;color:var(--ink);margin:0 0 12px;max-height:200px;overflow:auto}
+@media (max-width:900px){.contact-grid{grid-template-columns:1fr}}
+@media (max-width:560px){form{grid-template-columns:1fr}}
+
+/* ---------- FOOTER ---------- */
+footer{border-top:1px solid var(--line);padding-block:40px calc(40px + env(safe-area-inset-bottom,0px))}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer a{text-decoration:none;color:var(--mist)}
+footer a:hover{color:var(--ink)}
+
+/* ---------- LIGHTBOX ---------- */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(4,3,7,.94);display:grid;place-items:center;padding:max(16px,env(safe-area-inset-top,0px)) var(--gutter-r) max(16px,env(safe-area-inset-bottom,0px)) var(--gutter);animation:fade .35s both}
+.lb-inner{width:min(1200px,100%);display:flex;flex-direction:column;gap:14px}
+.lb-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.lb-close{background:none;border:1px solid var(--line);color:var(--ink);width:44px;height:44px;border-radius:50%;cursor:pointer;font-size:20px;line-height:1}
+.lb-close:hover{border-color:var(--violet)}
+.lb-stage{position:relative;aspect-ratio:16/9;max-width:100%;max-height:78vh;background:#000;border:1px solid var(--line);border-radius:4px;overflow:hidden;display:grid;place-items:center}
+.lb-stage.vertical{aspect-ratio:9/16;height:min(78vh, calc((100vw - 32px) * 16 / 9));width:auto;margin:0 auto}
+.lb-link{margin-top:6px}
+.lb-stage iframe{width:100%;height:100%;border:0;background:#000}
+.lb-clips{display:flex;gap:8px;flex-wrap:wrap}
+.lb-clips .btn{font-size:12px}
+.lb-clips .btn.on{background:var(--violet);border-color:var(--violet);color:var(--ink)}
+.lb-stage video{width:100%;height:100%;object-fit:contain;background:#000}
+.lb-empty{text-align:center;padding:24px;display:flex;flex-direction:column;gap:12px;align-items:center;max-width:52ch}
+.lb-empty h4{margin:0;font-family:var(--display);font-size:clamp(24px,3vw,36px);font-weight:400}
+.lb-empty p{color:var(--mist);font-size:15px}
+.lb-empty code{font-family:var(--mono);font-size:12px;color:var(--ink);background:var(--panel);padding:2px 6px;border-radius:2px}
+
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--void);padding:10px 18px;border-radius:999px;font-size:14px;font-weight:500;z-index:120;animation:fade .3s both}
+</style>
+
+<!-- ================================================================
+     ✦ EDIT YOUR VIDEOS HERE ✦
+     Everything you'll swap lives in BGP_CONTENT below. You never need to
+     touch the HTML or CSS to add or replace your work.
+
+     For the reel and each project:
+       video     → the full video that plays in the player
+                   e.g. "media/star-beer.mp4"   (.mp4 H.264 plays everywhere)
+       thumbnail → a still frame shown on the card
+                   e.g. "media/star-beer.jpg"   (1920×1080, or 1080×1920 for 9:16)
+       preview   → OPTIONAL short muted loop (5–10 s, under ~5 MB) that plays
+                   silently inside the card instead of the still
+       link      → OPTIONAL page to watch it elsewhere (YouTube, Vimeo,
+                   Instagram). Shown as a "Watch on…" button in the player.
+       format    → "16:9", "9:16", "4:5" or "1:1" — sets the player shape
+
+     Projects also have:
+       roles     → your responsibilities on that project. List only what
+                   applies, e.g. ["Creative direction", "Cinematography",
+                   "Editing", "Color grading"]. Remove a line to hide it.
+
+     To replace a video: change that one project's video / thumbnail line
+     (or send the new file and the new path is set for you). Leave a field
+     as "" and the page shows the animated placeholder.
+     ================================================================ -->
+<script>
+window.BGP_CONTENT = {
+  reel: {
+    title:     "Showreel 2026",
+    runtime:   "",            // e.g. "01:30" — shown in the frame corner
+    video:     "",            // e.g. "media/showreel.mp4"
+    thumbnail: "media/showreel.jpg",
+    preview:   "media/showreel-loop.mp4",            // e.g. "media/showreel-loop.mp4"
+    link:      "",            // e.g. "https://vimeo.com/..."
+    drive:     "1AVsV1yuN9MTgxmV-Qidb2g4lrH9308cs",   // Google Drive file id (BGP Promo)
+  },
+
+  // Three projects. Order here = order on the page.
+  projects: [
+    {
+      title:       "Star",
+      titleAccent: "Beer",
+      category:    "Commercial Production",
+      description: "A commercial built to make the product feel like the main character: cinematic lighting, controlled movement and a finish made for screens of every size.",
+      roles:       ["Creative direction", "Cinematography", "Editing", "Color grading"],
+      tags:        ["Commercial", "Beverage", "Brand film"],
+      format:      "16:9",
+      video: "", thumbnail: "media/star-beer.jpg", preview: "media/star-beer-loop.mp4", link: "",
+      clips: [{title:"Star Beer IG Reel", drive:"1RH8rKPJdTVvfEMajSGBUUSwckXx4vYAV"}],
+    },
+    {
+      title:       "Fashion &",
+      titleAccent: "Model Visuals",
+      category:    "Fashion & Model",
+      description: "Editorial-minded visuals for models and fashion brands: movement, texture and mood, shot and finished to feel like a campaign.",
+      roles:       ["Creative direction", "Cinematography", "Editing", "Color grading"],
+      tags:        ["Fashion", "Model reel", "Campaign"],
+      format:      "4:5",
+      video: "", thumbnail: "media/fashion.jpg", preview: "media/fashion-loop.mp4", link: "",
+      clips: [{title:"Cali Printz", drive:"1IjuD3oBPijC2PSEmW6wbbPwsHjrsCmea"}, {title:"Spencer Reel", drive:"1Qw9783Mo-myEh84iYcmjRNnSJBAdeZpi"}, {title:"Poison Ivy", drive:"1hnfBtdSztImfqaTXIsCRb7tDwiNs0OFg"}],
+    },
+    {
+      title:       "DJ &",
+      titleAccent: "Nightlife Visuals",
+      category:    "DJ & Nightlife",
+      description: "The energy of the room, captured and cut to the beat: DJ sets, crowds and club lighting, graded and paced for the feed.",
+      roles:       ["Cinematography", "Editing", "Color grading"],
+      tags:        ["DJ", "Nightlife", "Event"],
+      format:      "16:9",
+      video: "", thumbnail: "media/nightlife.jpg", preview: "media/nightlife-loop.mp4", link: "",
+      clips: [{title:"The Night Show", drive:"1e439IDkmR2RNmQ5UK7idXqykxN2hsU7z"}, {title:"Boss Cigar", drive:"1IgIKNy8-Yz5xNNzwH3AOCraWWCbL4v9V"}, {title:"Nightlife Recap", drive:"19IU3ss7xdP6KYGXuxqO1tCo0KO8VwUGS"}],
+    },
+  ],
+
+  contact: {
+    email:           "blackgalaxyproductions@gmail.com",
+    instagram:       "https://www.instagram.com/blackgalaxyproductions",
+    instagramHandle: "@blackgalaxyproductions",
+  },
+};
+</script>
+
+<nav class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Black Galaxy Productions home">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <circle cx="16" cy="16" r="15" fill="none" stroke="#f4f2f7" stroke-width="1"/>
+        <circle cx="16" cy="16" r="9" fill="#07060a" stroke="#7b4dff" stroke-width="1"/>
+        <path d="M16 5 L17.2 14.8 L27 16 L17.2 17.2 L16 27 L14.8 17.2 L5 16 L14.8 14.8 Z" fill="#f4f2f7"/>
+      </svg>
+      <span class="brand-name">Black Galaxy</span>
+    </a>
+    <div class="nav-links">
+      <a href="#reel">Reel</a>
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+      <a class="btn sm" href="#contact">Book a shoot</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu"><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <div class="wrap">
+      <a href="#reel">Reel</a>
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="#contact">Book a shoot</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <p class="mono eyebrow">Los Angeles · Videography for nightlife, fashion &amp; brands</p>
+    <h1>
+      <span class="row"><span>Cut for</span></span>
+      <span class="row"><span><em>after dark</em><span class="wide">&amp;</span></span></span>
+      <span class="row"><span>beyond.</span></span>
+    </h1>
+    <div class="hero-foot">
+      <p class="hero-lede"><strong>Los Angeles videography for nightlife venues, fashion and model brands, and agencies.</strong> Event recaps and monthly social content, directed, shot and edited in-house. Already have footage? Remote editing and post-production, delivered from anywhere.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#contact">Book a shoot
+          <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        </a>
+        <a class="btn ghost" href="https://www.instagram.com/blackgalaxyproductions" target="_blank" rel="noopener">DM “SHOOT” on Instagram</a>
+      </div>
+    </div>
+    <div class="slate" aria-label="What Black Galaxy delivers">
+      <div><span class="mono">For</span><b>Venues · Agencies · Models · Brands</b></div>
+      <div><span class="mono">Services</span><b>Direct · Shoot · Edit · Color</b></div>
+      <div><span class="mono">Formats</span><b>16:9 · 9:16 · 4:5 · 1:1</b></div>
+      <div><span class="mono">Workflow</span><b>LA on set + remote post</b></div>
+    </div>
+  </div>
+</header>
+
+<!-- REEL -->
+<section class="sec" id="reel">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="mono tc">TC 00:01:00:00</span>
+      <div>
+        <h2>The <em>showreel</em></h2>
+        <p class="sub">The work in one cut. Press play with the sound on.</p>
+      </div>
+    </div>
+    <div class="reel-frame reveal" id="reelFrame" role="button" tabindex="0" aria-label="Play showreel">
+      <canvas id="reelCanvas" aria-hidden="true"></canvas>
+      <div class="brackets" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      <div class="reel-ui">
+        <div class="reel-top">
+          <span class="mono rec"><i></i><span id="reelLabel">Showreel</span></span>
+          <span class="mono">BGP · 24 fps</span>
+        </div>
+        <div class="reel-bot">
+          <span class="mono" id="reelTC">00:00:00:00</span>
+          <span class="mono" id="reelRuntime">16:9</span>
+        </div>
+      </div>
+      <div class="play" aria-hidden="true"><svg viewBox="0 0 20 24"><path d="M0 0 L20 12 L0 24 Z" fill="#f4f2f7"/></svg></div>
+      <span class="mono ph-note" id="reelNote">Reel coming soon</span>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marquee"></div>
+</div>
+
+<!-- WORK -->
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="mono tc">TC 00:02:00:00</span>
+      <div>
+        <h2>Selected <em>work</em></h2>
+        <p class="sub">Three projects across commercial, fashion and nightlife. Tap any frame to watch, and see what I handled on each.</p>
+      </div>
+    </div>
+    <div class="work-grid" id="workGrid"></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="sec services" id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="mono tc">TC 00:03:00:00</span>
+      <div>
+        <h2>Production, plus <em>remote</em> post-production</h2>
+        <p class="sub">Black Galaxy directs and shoots premium content, and also specializes in remote video editing and post-production. Hand over a concept or hand over footage: either way you get a cinematic finish, wherever you are.</p>
+      </div>
+    </div>
+
+    <div class="who reveal" aria-label="Who the editing service is for">
+      <div><b>Creators</b><span>YouTube, Reels, TikTok and podcast clips</span></div>
+      <div><b>Artists</b><span>Music videos, visualizers and release content</span></div>
+      <div><b>Brands</b><span>Campaigns, events, product and social content</span></div>
+    </div>
+
+    <div class="svc-list">
+      <div class="svc reveal">
+        <span class="spec">Venues · agencies · brands</span>
+        <h3>Event recaps &amp; monthly content</h3>
+        <div>
+          <p>The simplest way to work together. I shoot your event or venue in Los Angeles, then deliver a recap film and a batch of vertical clips cut for Instagram and TikTok, ready to post.</p>
+          <ul><li>Event recap</li><li>Vertical social clips</li><li>Monthly retainer</li></ul>
+        </div>
+      </div>
+      <div class="svc reveal">
+        <span class="spec">Concept to camera</span>
+        <h3>Creative production</h3>
+        <div>
+          <p>Creative direction and cinematography for commercials, fashion and model visuals, and nightlife content. A single point of view from idea through the shoot to the final grade.</p>
+          <ul><li>Creative direction</li><li>Cinematography</li><li>Commercial / fashion / nightlife</li></ul>
+        </div>
+      </div>
+      <div class="svc reveal">
+        <span class="spec">16:9 · long-form</span>
+        <h3>Video editing</h3>
+        <div>
+          <p>Story-first edits for campaigns, events, documentary pieces and brand films. Structure, pacing and a finish that holds up on a big screen.</p>
+          <ul><li>Assembly to final</li><li>Color grade</li><li>Sound mix</li></ul>
+        </div>
+      </div>
+      <div class="svc reveal">
+        <span class="spec">9:16 · 4:5 · 1:1</span>
+        <h3>Short-form content</h3>
+        <div>
+          <p>Reels, TikToks and Shorts built for the first second. Hooks, captions, sound design, and cutdowns from one shoot into a month of posts.</p>
+          <ul><li>Reels / TikTok / Shorts</li><li>Captions</li><li>Batch cutdowns</li></ul>
+        </div>
+      </div>
+      <div class="svc reveal">
+        <span class="spec">Edit to the beat</span>
+        <h3>Music videos</h3>
+        <div>
+          <p>Performance and narrative cuts that move with the track. Rhythm, transitions, effects and a grade that matches the artist's world.</p>
+          <ul><li>Performance + narrative</li><li>Effects</li><li>Vertical teasers</li></ul>
+        </div>
+      </div>
+      <div class="svc reveal">
+        <span class="spec">Finishing</span>
+        <h3>Creative post-production</h3>
+        <div>
+          <p>The surreal layer. Stylized color, motion graphics, compositing and VFX for footage that needs to feel like a fever dream.</p>
+          <ul><li>Color</li><li>Motion graphics</li><li>VFX / compositing</li></ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="process reveal" aria-label="How a remote project runs">
+      <div class="step"><span class="n">01</span><h4>Brief</h4><p>Tell me the goal, the platform, references and the deadline.</p></div>
+      <div class="step"><span class="n">02</span><h4>Upload</h4><p>Share footage by Google Drive, Dropbox or WeTransfer.</p></div>
+      <div class="step"><span class="n">03</span><h4>First cut</h4><p>A full draft with timecoded notes on the creative choices.</p></div>
+      <div class="step"><span class="n">04</span><h4>Revisions</h4><p>Leave notes by timecode. I refine until it's right.</p></div>
+      <div class="step"><span class="n">05</span><h4>Delivery</h4><p>Final exports in every format and aspect ratio you need.</p></div>
+    </div>
+
+    <div class="remote reveal">
+      <p>Projects start with a 50% deposit and the balance on delivery. Send the details below and I'll reply with a quote for your scope.</p>
+      <a class="btn" href="#contact">Get a quote</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <span class="mono eyebrow">TC 00:04:00:00 · Contact</span>
+      <h2 style="margin-top:28px">Let's make it <em>unforgettable.</em></h2>
+      <p class="hero-lede" style="margin-top:24px">Tell me what you're working on: a shoot, an edit, or both. Every project gets a quote for its scope before any work starts.</p>
+      <div class="direct">
+        <div class="hero-actions" style="justify-content:flex-start">
+          <a class="btn" href="mailto:blackgalaxyproductions@gmail.com?subject=Project%20inquiry">Email me</a>
+          <a class="btn ghost" href="https://www.instagram.com/blackgalaxyproductions" target="_blank" rel="noopener">DM “SHOOT” on Instagram</a>
+        </div>
+        <div class="direct-row">
+          <span class="mono">Email</span>
+          <div class="val"><span id="emailText"></span><button class="copy" type="button" data-copy="email">Copy</button></div>
+        </div>
+        <div class="direct-row">
+          <span class="mono">Instagram</span>
+          <div class="val"><a id="igLink" target="_blank" rel="noopener"></a></div>
+        </div>
+      </div>
+    </div>
+
+    <form id="brief" class="reveal" novalidate>
+      <div class="field">
+        <label for="f-name">Name <span class="req" aria-hidden="true">*</span></label>
+        <input id="f-name" name="name" autocomplete="name" placeholder="Your name" required>
+      </div>
+      <div class="field">
+        <label for="f-email">Email <span class="req" aria-hidden="true">*</span></label>
+        <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@studio.com" required>
+      </div>
+      <div class="field full">
+        <label id="svc-label">What do you need?</label>
+        <div class="chips" role="group" aria-labelledby="svc-label">
+          <input type="checkbox" id="s0" value="Production / shoot"><label for="s0">Production / shoot</label>
+          <input type="checkbox" id="s1" value="Remote video editing"><label for="s1">Remote editing</label>
+          <input type="checkbox" id="s2" value="Short-form"><label for="s2">Short-form</label>
+          <input type="checkbox" id="s3" value="Music video"><label for="s3">Music video</label>
+          <input type="checkbox" id="s4" value="Color / VFX"><label for="s4">Color / VFX</label>
+        </div>
+      </div>
+      <div class="field">
+        <label for="f-deadline">Deadline</label>
+        <input id="f-deadline" name="deadline" placeholder="e.g. end of November">
+      </div>
+      <div class="field">
+        <label for="f-budget">Budget</label>
+        <select id="f-budget" name="budget">
+          <option value="">Select a range</option>
+          <option>$500 – $1,500</option>
+          <option>$1,500 – $5,000</option>
+          <option>$5,000+</option>
+          <option>Not sure yet</option>
+        </select>
+      </div>
+      <div class="field full">
+        <label for="f-msg">The project</label>
+        <textarea id="f-msg" name="message" placeholder="What's the footage, where will it live, and what should it feel like?"></textarea>
+      </div>
+      <div class="form-foot">
+        <small id="formHint" aria-live="polite">Your brief is formatted into an email you can send in one step.</small>
+        <button class="btn" type="submit">Prepare my brief</button>
+      </div>
+      <div class="result" id="result" hidden>
+        <p>Your brief is ready. Copy it and send it to <span id="resultEmail"></span>.</p>
+        <pre id="resultText"></pre>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn sm" type="button" id="copyBrief">Copy brief</button>
+          <a class="btn sm ghost" id="mailBrief" href="#">Open in email app</a>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="mono">© <span id="yr"></span> Black Galaxy Productions</span>
+    <span class="mono"><a href="#top">Back to top ↑</a></span>
+  </div>
+</footer>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+  <div class="lb-inner">
+    <div class="lb-head">
+      <span class="mono" id="lbTitle">Showreel</span>
+      <button class="lb-close" id="lbClose" aria-label="Close player">×</button>
+    </div>
+    <div class="lb-stage" id="lbStage"></div>
+    <div class="lb-clips" id="lbClips"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  const C = window.BGP_CONTENT;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.documentElement.classList.add('js');
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  /* ---------- nav ---------- */
+  const nav = document.getElementById('nav');
+  const onScroll = () => nav.classList.toggle('scrolled', scrollY > 40);
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  const menuBtn = document.getElementById('menuBtn'), menu = document.getElementById('mobileMenu');
+  function setMenu(open){
+    menu.hidden = !open;
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    nav.classList.toggle('scrolled', open || scrollY > 40);
+  }
+  menuBtn.addEventListener('click', () => setMenu(menu.hidden));
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+  addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.hidden) { setMenu(false); menuBtn.focus(); } });
+  matchMedia('(min-width: 821px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
+
+  // escape any text from BGP_CONTENT before it goes into markup
+  const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const linkName = url => {
+    try {
+      const h = new URL(url).hostname.replace(/^www\./,'');
+      if (/youtu/.test(h)) return 'YouTube';
+      if (/vimeo/.test(h)) return 'Vimeo';
+      if (/instagram/.test(h)) return 'Instagram';
+      if (/tiktok/.test(h)) return 'TikTok';
+      return h;
+    } catch(_) { return 'the web'; }
+  };
+
+  /* ---------- hero starfield ---------- */
+  function starfield(canvas, opts){
+    const ctx = canvas.getContext('2d');
+    let w, h, stars = [], dpr = Math.min(devicePixelRatio || 1, 2);
+    const density = opts.density || 0.00018;
+    function size(){
+      const r = canvas.getBoundingClientRect();
+      w = r.width; h = r.height;
+      canvas.width = w * dpr; canvas.height = h * dpr;
+      ctx.setTransform(dpr,0,0,dpr,0,0);
+      const n = Math.round(w * h * density);
+      stars = Array.from({length:n}, () => ({
+        x: Math.random()*w, y: Math.random()*h,
+        r: Math.random() < .92 ? Math.random()*1.1+.2 : Math.random()*1.6+1.2,
+        a: Math.random()*.7+.2, t: Math.random()*Math.PI*2,
+        s: Math.random()*.015+.004, v: Math.random()*.06+.01,
+        hue: Math.random() < .15
+      }));
+    }
+    let mx = 0, my = 0;
+    if (opts.parallax) addEventListener('pointermove', e => { mx = (e.clientX / innerWidth - .5); my = (e.clientY / innerHeight - .5); }, {passive:true});
+    function draw(){
+      ctx.clearRect(0,0,w,h);
+      if (opts.bg) opts.bg(ctx,w,h);
+      for (const s of stars){
+        s.t += s.s; if (!reduced) { s.x -= s.v; if (s.x < -2) s.x = w + 2; }
+        const tw = .55 + .45*Math.sin(s.t);
+        const px = s.x + mx * s.r * 8, py = s.y + my * s.r * 8;
+        ctx.globalAlpha = s.a * tw;
+        ctx.fillStyle = s.hue ? '#b9a2ff' : '#f4f2f7';
+        ctx.beginPath(); ctx.arc(px, py, s.r, 0, Math.PI*2); ctx.fill();
+        if (s.r > 1.3){ // four-point glint on the brightest stars
+          ctx.globalAlpha = s.a * tw * .5;
+          ctx.fillRect(px - s.r*3, py - .3, s.r*6, .6);
+          ctx.fillRect(px - .3, py - s.r*3, .6, s.r*6);
+        }
+      }
+      ctx.globalAlpha = 1;
+      if (opts.after) opts.after(ctx,w,h);
+    }
+    let raf, visible = true;
+    function loop(){ draw(); if (!reduced && visible) raf = requestAnimationFrame(loop); }
+    new ResizeObserver(() => { size(); draw(); }).observe(canvas);
+    new IntersectionObserver(([e]) => { visible = e.isIntersecting; cancelAnimationFrame(raf); if (visible) loop(); }).observe(canvas);
+    size(); loop();
+  }
+  starfield(document.getElementById('stars'), {density:.00022, parallax:true});
+
+  /* ---------- placeholder art for empty video slots ---------- */
+  const palettes = [
+    ['#2a1458','#07060a','#7b4dff'],
+    ['#140d22','#07060a','#5a2fd6'],
+    ['#1d0f3a','#050408','#9b7bff'],
+    ['#0f0a1c','#07060a','#6b3cf0'],
+  ];
+  function placeholder(canvas, i){
+    const p = palettes[i % palettes.length];
+    starfield(canvas, {
+      density: .0003,
+      bg(ctx,w,h){
+        const t = performance.now()/6000;
+        const g = ctx.createRadialGradient(w*(.5+.25*Math.cos(t+i)), h*(.45+.2*Math.sin(t*1.3+i)), 0, w*.5, h*.5, Math.max(w,h)*.8);
+        g.addColorStop(0, p[0]); g.addColorStop(.55, p[1]); g.addColorStop(1, '#000');
+        ctx.fillStyle = g; ctx.fillRect(0,0,w,h);
+        // a slow eclipse: the surreal centerpiece of every placeholder
+        const cx = w*.5, cy = h*.5, R = Math.min(w,h)*.18;
+        ctx.save();
+        ctx.shadowColor = p[2]; ctx.shadowBlur = R*.9;
+        ctx.strokeStyle = p[2]; ctx.globalAlpha = .65; ctx.lineWidth = 1.2;
+        ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI*2); ctx.stroke();
+        ctx.restore();
+        ctx.fillStyle = '#000'; ctx.beginPath(); ctx.arc(cx + R*.06*Math.sin(t*2), cy, R*.97, 0, Math.PI*2); ctx.fill();
+      },
+      after(ctx,w,h){ // film grain + letterbox lines
+        ctx.globalAlpha = .05; ctx.fillStyle = '#fff';
+        for (let k=0;k<w*h/900;k++) ctx.fillRect(Math.random()*w, Math.random()*h, 1, 1);
+        ctx.globalAlpha = 1;
+      }
+    });
+  }
+
+  function mediaInto(container, item, i, canvasEl){
+    if (item.preview){
+      const v = document.createElement('video');
+      Object.assign(v, {src:item.preview, muted:true, loop:true, autoplay:true, playsInline:true});
+      v.setAttribute('muted',''); v.setAttribute('playsinline','');
+      if (item.thumbnail) v.poster = item.thumbnail;
+      container.prepend(v); canvasEl && canvasEl.remove(); return true;
+    }
+    if (item.thumbnail){
+      const img = new Image(); img.src = item.thumbnail; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';
+      container.prepend(img);
+      if (canvasEl){ img.addEventListener('error', () => { img.remove(); placeholder(canvasEl, i); }); img.addEventListener('load', () => canvasEl.remove()); }
+      return true;
+    }
+    placeholder(canvasEl, i); return false;
+  }
+
+  /* ---------- reel ---------- */
+  const reelFrame = document.getElementById('reelFrame');
+  const hasReelMedia = mediaInto(reelFrame, C.reel, 0, document.getElementById('reelCanvas'));
+  const reelTitle = C.reel.title || 'Showreel';
+  document.getElementById('reelLabel').textContent = reelTitle;
+  reelFrame.setAttribute('aria-label', 'Play ' + reelTitle);
+  if (C.reel.runtime) document.getElementById('reelRuntime').textContent = 'RT ' + C.reel.runtime;
+  if (C.reel.video || C.reel.drive || hasReelMedia) document.getElementById('reelNote').remove();
+  // running timecode, 24fps
+  const tcEl = document.getElementById('reelTC'); const t0 = performance.now();
+  const pad = n => String(n).padStart(2,'0');
+  setInterval(() => {
+    const f = Math.floor((performance.now()-t0)/1000*24);
+    tcEl.textContent = `${pad(Math.floor(f/86400))}:${pad(Math.floor(f/1440)%60)}:${pad(Math.floor(f/24)%60)}:${pad(f%24)}`;
+  }, 1000/24);
+  const openReel = () => openPlayer({...C.reel, title:reelTitle, format:'16:9'});
+  reelFrame.addEventListener('click', openReel);
+  reelFrame.addEventListener('keydown', e => { if (e.key==='Enter' || e.key===' ') { e.preventDefault(); openReel(); } });
+
+  /* ---------- marquee ---------- */
+  const words = ['Los Angeles','Event recaps','Nightlife','Fashion','Commercial','Color grading','Remote editing'];
+  const mq = document.getElementById('marquee');
+  const one = words.map(w => `<span>${w}</span><span class="star">✦</span>`).join('');
+  mq.innerHTML = one + one;
+
+  /* ---------- work cards ---------- */
+  const grid = document.getElementById('workGrid');
+  C.projects.slice(0,3).forEach((p, i) => {
+    const b = document.createElement('button');
+    b.className = 'card reveal'; b.type = 'button';
+    const fullTitle = [p.title, p.titleAccent].filter(Boolean).join(' ');
+    b.setAttribute('aria-label', `Play ${p.category || 'project'}: ${fullTitle}`);
+    const isPh = !p.video && !p.thumbnail && !p.preview && !p.link && !(p.clips&&p.clips.length);
+    b.innerHTML = `
+      <div class="thumb">
+        <canvas aria-hidden="true"></canvas>
+        ${isPh ? '<span class="ph-badge">Video coming soon</span>' : ''}
+        <div class="play" aria-hidden="true"><svg viewBox="0 0 20 24"><path d="M0 0 L20 12 L0 24 Z" fill="#f4f2f7"/></svg></div>
+      </div>
+      <div class="card-meta">
+        <span class="mono">${String(i+1).padStart(2,'0')} · ${esc(p.category)}</span>
+        <span class="mono">${esc(p.format || '16:9')}</span>
+      </div>
+      <h3>${esc(p.title)} ${p.titleAccent ? `<em>${esc(p.titleAccent)}</em>` : ''}</h3>
+      <p>${esc(p.description)}</p>
+      ${(p.roles && p.roles.length) ? `<div class="roles"><span class="roles-label">My responsibilities</span><ul>${p.roles.map(r=>`<li>${esc(r)}</li>`).join('')}</ul></div>` : ''}
+      <div class="tags">${(p.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div>
+      <span class="card-cta">${isPh ? 'Preview slot' : 'Watch project'} →</span>`;
+    grid.appendChild(b);
+    mediaInto(b.querySelector('.thumb'), p, i+1, b.querySelector('canvas'));
+    b.addEventListener('click', () => openPlayer({...p, title:`${p.category ? p.category + ' · ' : ''}${fullTitle}`}));
+  });
+
+  /* ---------- lightbox ---------- */
+  const lb = document.getElementById('lb'), stage = document.getElementById('lbStage');
+  let lastFocus;
+  function openPlayer(item){
+    lastFocus = document.activeElement;
+    document.getElementById('lbTitle').textContent = item.title;
+    const shape = {'9:16':'9/16','4:5':'4/5','1:1':'1/1'}[item.format];
+    stage.classList.toggle('vertical', item.format === '9:16');
+    stage.style.aspectRatio = shape && item.format !== '9:16' ? shape : '';
+    stage.innerHTML = '';
+    const clipsEl = document.getElementById('lbClips'); clipsEl.innerHTML = '';
+    const drv = id => `https://drive.google.com/file/d/${id}/preview`;
+    const list = (item.clips && item.clips.length) ? item.clips : (item.drive ? [{title:item.title, drive:item.drive}] : []);
+    if (list.length){
+      const play = c => {
+        const href = `https://drive.google.com/file/d/${c.drive}/view`;
+        stage.innerHTML = `<div class="lb-empty"><span class="mono">${esc(item.title)}</span>
+          <h4>${esc(c.title)}</h4>
+          <p>Opens the video in a new tab, ready to play.</p>
+          <a class="btn" href="${esc(href)}" target="_blank" rel="noopener">▶ Watch video ↗</a></div>`;
+        clipsEl.querySelectorAll('.btn').forEach(b => b.classList.toggle('on', b.dataset.id === c.drive));
+      };
+      if (list.length > 1) list.forEach(c => {
+        const b = document.createElement('button'); b.type = 'button'; b.className = 'btn sm ghost'; b.dataset.id = c.drive; b.textContent = c.title;
+        b.addEventListener('click', () => play(c)); clipsEl.appendChild(b);
+      });
+      play(list[0]);
+      lb.hidden = false; document.body.style.overflow = 'hidden';
+      document.getElementById('lbClose').focus();
+      return;
+    }
+    const linkBtn = item.link ? `<a class="btn sm ghost lb-link" href="${esc(item.link)}" target="_blank" rel="noopener">Watch on ${esc(linkName(item.link))} ↗</a>` : '';
+    if (item.video){
+      const v = document.createElement('video');
+      v.src = item.video; v.controls = true; v.autoplay = true; v.playsInline = true;
+      v.setAttribute('playsinline','');
+      if (item.thumbnail) v.poster = item.thumbnail;
+      v.addEventListener('error', () => {
+        stage.innerHTML = `<div class="lb-empty"><span class="mono">Video didn't load</span>
+          <h4>Check the file path</h4>
+          <p>The page looked for <code>${esc(item.video)}</code>. Make sure the file is uploaded next to the page and the name matches exactly, including capitals.</p>${linkBtn}</div>`;
+      });
+      stage.appendChild(v);
+    } else if (item.link){
+      stage.innerHTML = `<div class="lb-empty"><span class="mono">${esc(item.title)}</span>
+        <h4>Watch the full piece</h4><p>This project is hosted on ${esc(linkName(item.link))}.</p>${linkBtn}</div>`;
+    } else {
+      stage.innerHTML = `<div class="lb-empty">
+        <span class="mono">Video coming soon</span>
+        <h4>This project's video plays here</h4>
+        <p>Add a file path to <code>video</code> for this item in the <code>BGP_CONTENT</code> block at the top of the page, and it will play in this player.</p>
+      </div>`;
+    }
+    lb.hidden = false; document.body.style.overflow = 'hidden';
+    document.getElementById('lbClose').focus();
+  }
+  function closePlayer(){
+    const v = stage.querySelector('video'); if (v) v.pause();
+    document.getElementById('lbClips').innerHTML = '';
+    lb.hidden = true; stage.innerHTML = ''; document.body.style.overflow = '';
+    lastFocus && lastFocus.focus();
+  }
+  document.getElementById('lbClose').addEventListener('click', closePlayer);
+  lb.addEventListener('click', e => { if (e.target === lb) closePlayer(); });
+  addEventListener('keydown', e => {
+    if (lb.hidden) return;
+    if (e.key === 'Escape') closePlayer();
+    if (e.key === 'Tab'){ // keep keyboard focus inside the open player
+      const f = [...lb.querySelectorAll('button, a[href], video')];
+      if (!f.length) return;
+      const first = f[0], last = f[f.length-1];
+      if (e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+    }
+  });
+
+  /* ---------- reveal on scroll (visible at rest, enhanced when observed) ---------- */
+  const io = new IntersectionObserver(entries => entries.forEach(e => {
+    if (e.isIntersecting){ e.target.classList.remove('pre'); io.unobserve(e.target); }
+  }), {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(el => {
+    const r = el.getBoundingClientRect();
+    if (r.top > innerHeight) { el.classList.add('pre'); io.observe(el); }
+  });
+
+  /* ---------- contact ---------- */
+  const email = C.contact.email;
+  document.getElementById('emailText').textContent = email;
+  document.getElementById('resultEmail').textContent = email;
+  const ig = document.getElementById('igLink');
+  ig.href = C.contact.instagram; ig.textContent = C.contact.instagramHandle;
+
+  function toast(msg){
+    const t = document.createElement('div'); t.className = 'toast'; t.textContent = msg;
+    document.body.appendChild(t); setTimeout(() => t.remove(), 2200);
+  }
+  async function copyText(text, el){
+    try { await navigator.clipboard.writeText(text); toast('Copied'); }
+    catch(_) {
+      if (el){ const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+      toast('Selected. Press Ctrl/⌘+C to copy');
+    }
+  }
+  document.querySelector('[data-copy="email"]').addEventListener('click', () => copyText(email, document.getElementById('emailText')));
+
+  const form = document.getElementById('brief');
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const $ = id => document.getElementById(id);
+    const nameEl = $('f-name'), emailEl = $('f-email');
+    const name = nameEl.value.trim(), from = emailEl.value.trim();
+    const hint = $('formHint');
+    const badName = !name, badEmail = !/^\S+@\S+\.\S+$/.test(from);
+    nameEl.setAttribute('aria-invalid', String(badName));
+    emailEl.setAttribute('aria-invalid', String(badEmail));
+    if (badName || badEmail){
+      hint.textContent = badName ? 'Add your name so I know who the brief is from.' : 'Add a valid email address so I can reply.';
+      hint.classList.add('err');
+      (badName ? nameEl : emailEl).focus();
+      return;
+    }
+    hint.textContent = 'Your brief is formatted into an email you can send in one step.'; hint.classList.remove('err');
+    const svcs = [...form.querySelectorAll('.chips input:checked')].map(i => i.value).join(', ') || 'Not specified';
+    const body = `Name: ${name}\nEmail: ${from}\nServices: ${svcs}\nDeadline: ${$('f-deadline').value.trim() || 'Not specified'}\nBudget: ${$('f-budget').value || 'Not specified'}\n\n${$('f-msg').value.trim()}`;
+    document.getElementById('resultText').textContent = body;
+    document.getElementById('mailBrief').href = `mailto:${email}?subject=${encodeURIComponent('Project brief from ' + name)}&body=${encodeURIComponent(body)}`;
+    const res = document.getElementById('result'); res.hidden = false;
+    res.scrollIntoView({behavior: reduced ? 'auto' : 'smooth', block:'nearest'});
+  });
+  document.getElementById('copyBrief').addEventListener('click', () => copyText(document.getElementById('resultText').textContent, document.getElementById('resultText')));
+})();
+</script>
+
+</body></html>
